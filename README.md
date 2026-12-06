@@ -30,13 +30,13 @@ Open http://127.0.0.1:5000 in your browser. Click **Show Records** to load the c
 ## Marketing Campaign Dashboard project Screenshots
 
 ### Dashboard prior to “Show Records” click
-![Dashboard with the Show Records button](screenshots/dashboard_before.png)
+![Dashboard with the Show Records button](screenshots/6dashboardbefore.png)
 
 ### Customer data after clicking on "Show Records"
-![Customer table with five columns](screenshots/dashboard_records.png)
+![Customer table with five columns](screenshots/7dashboardrecords.png)
 
 ### Classification of Clients by Education Level
-![Bar chart of customer counts by education level](screenshots/dashboard_graph.png)
+![Bar chart of customer counts by education level](screenshots/8dashboardgraph.png)
 
 ### -Contributor:
 
